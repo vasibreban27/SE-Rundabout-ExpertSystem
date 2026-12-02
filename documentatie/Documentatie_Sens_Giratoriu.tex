@@ -29,11 +29,11 @@ s5: Coloană și obstacol temporar. Spațiul de după intrare este blocat în ca
 s6: Vizibilitate și date insuficiente. Vizibilitatea este redusă până la cadrul 13; urmează senzori degradați în 14-18, acoperire parțială în 19-23 și viteză necunoscută la 24. Din cadrul 25 există exact 40 m vizibilitate și date complete.
 
 \subsection*{3. Contribuții}
-Repartizarea scenariilor: Pal Roland - s1, s2, s3; Breban Vasile Sergiu - s4, s5, s6. Fișierul echipa.json înregistrează aceeași repartizare. Regulile, integrarea, testele, măsurătorile și documentația sunt componente comune ale proiectului.
+Repartizarea scenariilor: Pal Roland - s1, s2, s3; Breban Vasile Sergiu - s4, s5, s6. Fișierul scenes/echipa.json înregistrează aceeași repartizare. Regulile, integrarea, testele, măsurătorile și documentația sunt componente comune ale proiectului.
 
 \clearpage
 \subsection*{4. Reguli și detalii tehnice}
-Baza de cunoștințe este în DRIVER-AGENT.clp: 10 reguli de verificare (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentarea rutieră este indicată în [1]-[2].
+Baza de cunoștințe este în src/DRIVER-AGENT.clp: 10 reguli de verificare (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentarea rutieră este indicată în [1]-[2].
 
 {\small\begin{tabular}{@{}p{1.35cm} p{3.45cm} p{11.45cm}@{}}\toprule
 Regulă & Condiție & Interpretare în limbaj natural \\\midrule
@@ -117,13 +117,13 @@ Configurație: Windows-11-10.0.26300-SP0; Python 3.12.8; CLIPS 6.4/clipspy 1.0.6
 Rezultat: 180/180 decizii și motive corecte; 58/58 teste trecute, incluzând 41 de cazuri suplimentare, șapte strategii (1.260 de decizii) și toate cele șase scenarii prin batch CLIPS. Nicio afișare duplicată; 0 timpi zero din 5,400. Acestea sunt verificări pe date sintetice, nu o măsurare a preciziei în trafic real.
 
 \subsection*{8. Rulare și demonstrație}
-Pe Windows x64, din folderul care conține ruleaza.py, runtime-ul inclus permite rularea fără instalări globale:
+Pe Windows x64, din rădăcina proiectului, lângă RULARE.cmd, runtime-ul inclus permite rularea fără instalări globale:
 
 \begin{verbatim}
 .\RULARE.cmd --scenariu s4
-.\VERIFICARE.cmd
-.\TESTE.cmd
-.\MASURATORI.cmd
+.\unelte\VERIFICARE.cmd
+.\unelte\TESTE.cmd
+.\unelte\MASURATORI.cmd
 \end{verbatim}
 Demonstrație: s4/t20 - pieton, INTERZIS; t21 - PERMIS; t22-t24 - vehicul prioritar, INTERZIS; t25 - PERMIS; t30 - automobil deja în sens. Fișierele rezultate/decizii\_sN.csv și rezultate/timpi\_sN.csv conțin verificarea, respectiv statisticile fiecărui cadru. Timpii variază cu încărcarea calculatorului; după măsurători noi se regenerează documentele.
 

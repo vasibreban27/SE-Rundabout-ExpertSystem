@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-"runtime\python.exe" -B ruleaza.py %*
+"runtime\python.exe" -B src\ruleaza.py %*
 set "project_exit=%errorlevel%"
 echo.
 pause
