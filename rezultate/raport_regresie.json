@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "teste": 58,
+  "cazuri_suplimentare": 41,
+  "strategii": [
+    "depth",
+    "breadth",
+    "lex",
+    "mea",
+    "complexity",
+    "simplicity",
+    "random"
+  ],
+  "decizii_verificate_strategii": 1260,
+  "scenarii_native": 6,
+  "cadre_per_scenariu": 30,
+  "erori": []
+}

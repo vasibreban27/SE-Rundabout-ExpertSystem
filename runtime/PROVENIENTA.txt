@@ -1,0 +1,7 @@
+Python 3.12.8 embeddable x64: https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip
+clipspy 1.0.6: https://pypi.org/project/clipspy/1.0.6/
+Motor nativ CLIPS 6.4, inclus in extensia compilata clipspy.
+Framework aplicatie: Tictac 6.12 din arhiva furnizata de utilizator.
+Aceste versiuni reprezinta doua componente diferite, nu sunt interschimbabile.
+Licentele Python si pachetelor sunt incluse in acest director.
+Deciziile sunt calculate exclusiv de regulile CLIPS din DRIVER-AGENT.clp.

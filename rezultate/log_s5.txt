@@ -1,0 +1,126 @@
+REASON;1;viteza_prea_mare;ego
+REASON;1;in_afara_zonei_de_intrare;ego
+Cadrul 1: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;1;roundabout-entry-maneuver;prohibited
+TIME;1;0.000164
+REASON;2;viteza_prea_mare;ego
+REASON;2;in_afara_zonei_de_intrare;ego
+Cadrul 2: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;2;roundabout-entry-maneuver;prohibited
+TIME;2;0.000122
+REASON;3;viteza_prea_mare;ego
+REASON;3;in_afara_zonei_de_intrare;ego
+Cadrul 3: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;3;roundabout-entry-maneuver;prohibited
+TIME;3;0.0001201
+REASON;4;in_afara_zonei_de_intrare;ego
+Cadrul 4: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;4;roundabout-entry-maneuver;prohibited
+TIME;4;0.000113
+REASON;5;in_afara_zonei_de_intrare;ego
+Cadrul 5: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;5;roundabout-entry-maneuver;prohibited
+TIME;5;0.0001017
+REASON;6;intersectie_blocata;entry1
+REASON;6;in_afara_zonei_de_intrare;ego
+Cadrul 6: INTERZIS - inca se apropie: automobilul nu este la intrare; intersectia este blocata.
+DECISION;6;roundabout-entry-maneuver;prohibited
+TIME;6;0.0001233
+REASON;7;obstacol_pe_traiectorie;obstacle1
+REASON;7;intersectie_blocata;entry1
+Cadrul 7: INTERZIS - asteapta, nu patrunde: intersectia este blocata; obstacol pe traiectorie.
+DECISION;7;roundabout-entry-maneuver;prohibited
+TIME;7;0.0001268
+REASON;8;obstacol_pe_traiectorie;obstacle1
+REASON;8;intersectie_blocata;entry1
+Cadrul 8: INTERZIS - asteapta, nu patrunde: intersectia este blocata; obstacol pe traiectorie.
+DECISION;8;roundabout-entry-maneuver;prohibited
+TIME;8;0.0001226
+REASON;9;obstacol_pe_traiectorie;obstacle1
+REASON;9;intersectie_blocata;entry1
+Cadrul 9: INTERZIS - asteapta, nu patrunde: intersectia este blocata; obstacol pe traiectorie.
+DECISION;9;roundabout-entry-maneuver;prohibited
+TIME;9;0.0001466
+REASON;10;obstacol_pe_traiectorie;obstacle1
+REASON;10;intersectie_blocata;entry1
+Cadrul 10: INTERZIS - asteapta, nu patrunde: intersectia este blocata; obstacol pe traiectorie.
+DECISION;10;roundabout-entry-maneuver;prohibited
+TIME;10;0.0001193
+REASON;11;intersectie_blocata;entry1
+Cadrul 11: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;11;roundabout-entry-maneuver;prohibited
+TIME;11;0.0001452
+REASON;12;intersectie_blocata;entry1
+Cadrul 12: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;12;roundabout-entry-maneuver;prohibited
+TIME;12;9.69e-05
+REASON;13;intersectie_blocata;entry1
+Cadrul 13: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;13;roundabout-entry-maneuver;prohibited
+TIME;13;9.81e-05
+REASON;14;intersectie_blocata;entry1
+Cadrul 14: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;14;roundabout-entry-maneuver;prohibited
+TIME;14;0.0001201
+REASON;15;intersectie_blocata;entry1
+Cadrul 15: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;15;roundabout-entry-maneuver;prohibited
+TIME;15;9.61e-05
+REASON;16;intersectie_blocata;entry1
+Cadrul 16: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;16;roundabout-entry-maneuver;prohibited
+TIME;16;0.0001025
+REASON;17;intersectie_blocata;entry1
+Cadrul 17: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;17;roundabout-entry-maneuver;prohibited
+TIME;17;0.0001015
+REASON;18;intersectie_blocata;entry1
+Cadrul 18: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;18;roundabout-entry-maneuver;prohibited
+TIME;18;9.79e-05
+REASON;19;intersectie_blocata;entry1
+Cadrul 19: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;19;roundabout-entry-maneuver;prohibited
+TIME;19;9.87e-05
+REASON;20;intersectie_blocata;entry1
+Cadrul 20: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;20;roundabout-entry-maneuver;prohibited
+TIME;20;9.54e-05
+REASON;21;intersectie_blocata;entry1
+Cadrul 21: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;21;roundabout-entry-maneuver;prohibited
+TIME;21;9.46e-05
+REASON;22;intersectie_blocata;entry1
+Cadrul 22: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;22;roundabout-entry-maneuver;prohibited
+TIME;22;0.0001221
+REASON;23;intersectie_blocata;entry1
+Cadrul 23: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+DECISION;23;roundabout-entry-maneuver;prohibited
+TIME;23;0.0001135
+Cadrul 24: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;24;roundabout-entry-maneuver;allowed
+TIME;24;8.59e-05
+REASON;25;vehicul_prioritar;car1
+Cadrul 25: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;25;roundabout-entry-maneuver;prohibited
+TIME;25;0.0001088
+REASON;26;vehicul_prioritar;car1
+Cadrul 26: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;26;roundabout-entry-maneuver;prohibited
+TIME;26;0.0001083
+REASON;27;vehicul_prioritar;car1
+Cadrul 27: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;27;roundabout-entry-maneuver;prohibited
+TIME;27;0.0001214
+Cadrul 28: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;28;roundabout-entry-maneuver;allowed
+TIME;28;7.28e-05
+Cadrul 29: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;29;roundabout-entry-maneuver;allowed
+TIME;29;6.99e-05
+REASON;30;in_afara_zonei_de_intrare;ego
+Cadrul 30: INTERZIS - automobilul este deja in sens; intrarea nu se mai aplica.
+DECISION;30;roundabout-entry-maneuver;prohibited
+TIME;30;8.79e-05
+SFARSIT scenariu: 30 cadre.

@@ -1,0 +1,37 @@
+Scenariul s4: Pieton pe trecere si apoi vehicul in sens
+Responsabil: Breban Vasile Sergiu, grupa 4
+
+O trecere marcata se afla pe drumul de acces. Pietonul este pe trotuar in primele cadre, traverseaza pe sensul automobilului in cadrele 7-20, apoi elibereaza trecerea. Un vehicul din sens produce un nou conflict in cadrele 22-24. Intrarea este permisa in cadrul 21 si in cadrele 25-29.
+
+Pas nominal: 0.2 s. Validarea nu obliga executarea imediata a manevrei.
+
+t01: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t02: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t03: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t04: prohibited in_afara_zonei_de_intrare
+t05: prohibited in_afara_zonei_de_intrare
+t06: prohibited in_afara_zonei_de_intrare
+t07: prohibited pieton_prioritar
+t08: prohibited pieton_prioritar
+t09: prohibited pieton_prioritar
+t10: prohibited pieton_prioritar
+t11: prohibited pieton_prioritar
+t12: prohibited pieton_prioritar
+t13: prohibited pieton_prioritar
+t14: prohibited pieton_prioritar
+t15: prohibited pieton_prioritar
+t16: prohibited pieton_prioritar
+t17: prohibited pieton_prioritar
+t18: prohibited pieton_prioritar
+t19: prohibited pieton_prioritar
+t20: prohibited pieton_prioritar
+t21: allowed    conditii_verificate
+t22: prohibited vehicul_prioritar
+t23: prohibited vehicul_prioritar
+t24: prohibited vehicul_prioritar
+t25: allowed    conditii_verificate
+t26: allowed    conditii_verificate
+t27: allowed    conditii_verificate
+t28: allowed    conditii_verificate
+t29: allowed    conditii_verificate
+t30: prohibited in_afara_zonei_de_intrare

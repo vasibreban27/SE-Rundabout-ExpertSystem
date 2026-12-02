@@ -1,0 +1,22 @@
+{
+  "grupa": "4",
+  "studenti": [
+    {
+      "nume": "Breban Vasile Sergiu",
+      "scenarii": [
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "nume": "Pal Roland",
+      "scenarii": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "tema": "Patrundere in sens giratoriu"
+}

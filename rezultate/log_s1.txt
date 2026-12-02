@@ -1,0 +1,102 @@
+REASON;1;viteza_prea_mare;ego
+REASON;1;in_afara_zonei_de_intrare;ego
+Cadrul 1: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;1;roundabout-entry-maneuver;prohibited
+TIME;1;0.0001616
+REASON;2;viteza_prea_mare;ego
+REASON;2;in_afara_zonei_de_intrare;ego
+Cadrul 2: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;2;roundabout-entry-maneuver;prohibited
+TIME;2;0.0001355
+REASON;3;viteza_prea_mare;ego
+REASON;3;in_afara_zonei_de_intrare;ego
+Cadrul 3: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;3;roundabout-entry-maneuver;prohibited
+TIME;3;0.0001338
+REASON;4;in_afara_zonei_de_intrare;ego
+Cadrul 4: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;4;roundabout-entry-maneuver;prohibited
+TIME;4;0.0001833
+REASON;5;in_afara_zonei_de_intrare;ego
+Cadrul 5: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;5;roundabout-entry-maneuver;prohibited
+TIME;5;0.0001237
+REASON;6;in_afara_zonei_de_intrare;ego
+Cadrul 6: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;6;roundabout-entry-maneuver;prohibited
+TIME;6;0.0001074
+REASON;7;viteza_prea_mare;ego
+Cadrul 7: INTERZIS - asteapta, nu patrunde: viteza prea mare.
+DECISION;7;roundabout-entry-maneuver;prohibited
+TIME;7;0.000106
+Cadrul 8: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;8;roundabout-entry-maneuver;allowed
+TIME;8;8.32e-05
+Cadrul 9: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;9;roundabout-entry-maneuver;allowed
+TIME;9;8.04e-05
+Cadrul 10: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;10;roundabout-entry-maneuver;allowed
+TIME;10;9.41e-05
+Cadrul 11: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;11;roundabout-entry-maneuver;allowed
+TIME;11;7.8e-05
+Cadrul 12: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;12;roundabout-entry-maneuver;allowed
+TIME;12;9.65e-05
+Cadrul 13: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;13;roundabout-entry-maneuver;allowed
+TIME;13;7.89e-05
+Cadrul 14: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;14;roundabout-entry-maneuver;allowed
+TIME;14;7.95e-05
+Cadrul 15: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;15;roundabout-entry-maneuver;allowed
+TIME;15;9.57e-05
+Cadrul 16: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;16;roundabout-entry-maneuver;allowed
+TIME;16;7.69e-05
+Cadrul 17: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;17;roundabout-entry-maneuver;allowed
+TIME;17;7.62e-05
+Cadrul 18: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;18;roundabout-entry-maneuver;allowed
+TIME;18;7.78e-05
+Cadrul 19: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;19;roundabout-entry-maneuver;allowed
+TIME;19;7.56e-05
+Cadrul 20: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;20;roundabout-entry-maneuver;allowed
+TIME;20;7.52e-05
+Cadrul 21: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;21;roundabout-entry-maneuver;allowed
+TIME;21;8.8e-05
+Cadrul 22: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;22;roundabout-entry-maneuver;allowed
+TIME;22;7.41e-05
+Cadrul 23: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;23;roundabout-entry-maneuver;allowed
+TIME;23;7.38e-05
+Cadrul 24: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;24;roundabout-entry-maneuver;allowed
+TIME;24;9.03e-05
+Cadrul 25: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;25;roundabout-entry-maneuver;allowed
+TIME;25;7.53e-05
+Cadrul 26: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;26;roundabout-entry-maneuver;allowed
+TIME;26;7.51e-05
+Cadrul 27: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;27;roundabout-entry-maneuver;allowed
+TIME;27;8.66e-05
+Cadrul 28: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;28;roundabout-entry-maneuver;allowed
+TIME;28;7.5e-05
+Cadrul 29: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;29;roundabout-entry-maneuver;allowed
+TIME;29;7.28e-05
+REASON;30;in_afara_zonei_de_intrare;ego
+Cadrul 30: INTERZIS - automobilul este deja in sens; intrarea nu se mai aplica.
+DECISION;30;roundabout-entry-maneuver;prohibited
+TIME;30;9.3e-05
+SFARSIT scenariu: 30 cadre.

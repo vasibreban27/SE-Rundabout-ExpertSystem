@@ -1,0 +1,37 @@
+Scenariul s6: Vizibilitate si calitatea perceptiilor
+Responsabil: Breban Vasile Sergiu, grupa 4
+
+Vizibilitatea utilizabila este sub 40 m pana la cadrul 13; apoi apar succesiv senzori degradati (14-18), acoperire partiala (19-23) si viteza necunoscuta (24). Cadrul 25 are exact 40 m, senzori functionali si date complete. Intrarea este permisa in cadrele 25-29.
+
+Pas nominal: 0.2 s. Validarea nu obliga executarea imediata a manevrei.
+
+t01: prohibited in_afara_zonei_de_intrare, viteza_prea_mare, vizibilitate_redusa
+t02: prohibited in_afara_zonei_de_intrare, viteza_prea_mare, vizibilitate_redusa
+t03: prohibited in_afara_zonei_de_intrare, viteza_prea_mare, vizibilitate_redusa
+t04: prohibited in_afara_zonei_de_intrare, vizibilitate_redusa
+t05: prohibited in_afara_zonei_de_intrare, vizibilitate_redusa
+t06: prohibited in_afara_zonei_de_intrare, vizibilitate_redusa
+t07: prohibited vizibilitate_redusa
+t08: prohibited vizibilitate_redusa
+t09: prohibited vizibilitate_redusa
+t10: prohibited vizibilitate_redusa
+t11: prohibited vizibilitate_redusa
+t12: prohibited vizibilitate_redusa
+t13: prohibited vizibilitate_redusa
+t14: prohibited date_insuficiente
+t15: prohibited date_insuficiente
+t16: prohibited date_insuficiente
+t17: prohibited date_insuficiente
+t18: prohibited date_insuficiente
+t19: prohibited date_insuficiente
+t20: prohibited date_insuficiente
+t21: prohibited date_insuficiente
+t22: prohibited date_insuficiente
+t23: prohibited date_insuficiente
+t24: prohibited date_insuficiente
+t25: allowed    conditii_verificate
+t26: allowed    conditii_verificate
+t27: allowed    conditii_verificate
+t28: allowed    conditii_verificate
+t29: allowed    conditii_verificate
+t30: prohibited in_afara_zonei_de_intrare

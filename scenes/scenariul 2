@@ -1,0 +1,37 @@
+Scenariul s2: Prioritate unui vehicul deja in sens
+Responsabil: Pal Roland, grupa 4
+
+Un vehicul circula pe inel si se apropie de zona de conflict. Automobilul propriu asteapta la linia de intrare pana la cadrul 18 inclusiv. Vehiculul iese din zona de conflict in cadrul 19, iar intrarea devine permisa in cadrele 19-29.
+
+Pas nominal: 0.2 s. Validarea nu obliga executarea imediata a manevrei.
+
+t01: prohibited in_afara_zonei_de_intrare, vehicul_prioritar, viteza_prea_mare
+t02: prohibited in_afara_zonei_de_intrare, vehicul_prioritar, viteza_prea_mare
+t03: prohibited in_afara_zonei_de_intrare, vehicul_prioritar, viteza_prea_mare
+t04: prohibited in_afara_zonei_de_intrare, vehicul_prioritar
+t05: prohibited in_afara_zonei_de_intrare, vehicul_prioritar
+t06: prohibited in_afara_zonei_de_intrare, vehicul_prioritar
+t07: prohibited vehicul_prioritar
+t08: prohibited vehicul_prioritar
+t09: prohibited vehicul_prioritar
+t10: prohibited vehicul_prioritar
+t11: prohibited vehicul_prioritar
+t12: prohibited vehicul_prioritar
+t13: prohibited vehicul_prioritar
+t14: prohibited vehicul_prioritar
+t15: prohibited vehicul_prioritar
+t16: prohibited vehicul_prioritar
+t17: prohibited vehicul_prioritar
+t18: prohibited vehicul_prioritar
+t19: allowed    conditii_verificate
+t20: allowed    conditii_verificate
+t21: allowed    conditii_verificate
+t22: allowed    conditii_verificate
+t23: allowed    conditii_verificate
+t24: allowed    conditii_verificate
+t25: allowed    conditii_verificate
+t26: allowed    conditii_verificate
+t27: allowed    conditii_verificate
+t28: allowed    conditii_verificate
+t29: allowed    conditii_verificate
+t30: prohibited in_afara_zonei_de_intrare

@@ -1,0 +1,15 @@
+; s1, cadrul 2, timp relativ 0.2 s
+; Date simulate; rezultatul asteptat este in scenes/asteptat.csv.
+(ag_percept (percept_pobj ego) (percept_pname isa) (percept_pval ego_vehicle))
+(ag_percept (percept_pobj ego) (percept_pname zone) (percept_pval approach))
+(ag_percept (percept_pobj ego) (percept_pname speed_kmh) (percept_pval 22))
+(ag_percept (percept_pobj roundabout1) (percept_pname isa) (percept_pval roundabout))
+(ag_percept (percept_pobj roundabout1) (percept_pname recognized) (percept_pval yes))
+(ag_percept (percept_pobj entry1) (percept_pname isa) (percept_pval entry_segment))
+(ag_percept (percept_pobj entry1) (percept_pname state) (percept_pval free))
+(ag_percept (percept_pobj road1) (percept_pname isa) (percept_pval road))
+(ag_percept (percept_pobj road1) (percept_pname visibility_m) (percept_pval 60))
+(ag_percept (percept_pobj sensors1) (percept_pname isa) (percept_pval sensor_system))
+(ag_percept (percept_pobj sensors1) (percept_pname health) (percept_pval ok))
+(ag_percept (percept_pobj sensors1) (percept_pname coverage) (percept_pval complete))
+(ag_percept (percept_pobj crossing1) (percept_pname isa) (percept_pval marked_crosswalk))

@@ -1,0 +1,37 @@
+Scenariul s1: Sens liber si apropiere controlata
+Responsabil: Pal Roland, grupa 4
+
+Automobilul se apropie si reduce viteza. Cadrul 7 testeaza 18 km/h, iar cadrul 8 valoarea limita de 15 km/h. Zona este libera. Patrunderea este validata in cadrele 8-29; din cadrul 30 automobilul este in interior, deci intrebarea despre intrare nu mai este aplicabila.
+
+Pas nominal: 0.2 s. Validarea nu obliga executarea imediata a manevrei.
+
+t01: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t02: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t03: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t04: prohibited in_afara_zonei_de_intrare
+t05: prohibited in_afara_zonei_de_intrare
+t06: prohibited in_afara_zonei_de_intrare
+t07: prohibited viteza_prea_mare
+t08: allowed    conditii_verificate
+t09: allowed    conditii_verificate
+t10: allowed    conditii_verificate
+t11: allowed    conditii_verificate
+t12: allowed    conditii_verificate
+t13: allowed    conditii_verificate
+t14: allowed    conditii_verificate
+t15: allowed    conditii_verificate
+t16: allowed    conditii_verificate
+t17: allowed    conditii_verificate
+t18: allowed    conditii_verificate
+t19: allowed    conditii_verificate
+t20: allowed    conditii_verificate
+t21: allowed    conditii_verificate
+t22: allowed    conditii_verificate
+t23: allowed    conditii_verificate
+t24: allowed    conditii_verificate
+t25: allowed    conditii_verificate
+t26: allowed    conditii_verificate
+t27: allowed    conditii_verificate
+t28: allowed    conditii_verificate
+t29: allowed    conditii_verificate
+t30: prohibited in_afara_zonei_de_intrare

@@ -1,0 +1,118 @@
+REASON;1;viteza_prea_mare;ego
+REASON;1;in_afara_zonei_de_intrare;ego
+Cadrul 1: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;1;roundabout-entry-maneuver;prohibited
+TIME;1;0.0001811
+REASON;2;viteza_prea_mare;ego
+REASON;2;in_afara_zonei_de_intrare;ego
+Cadrul 2: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;2;roundabout-entry-maneuver;prohibited
+TIME;2;0.0001338
+REASON;3;viteza_prea_mare;ego
+REASON;3;in_afara_zonei_de_intrare;ego
+Cadrul 3: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare.
+DECISION;3;roundabout-entry-maneuver;prohibited
+TIME;3;0.0001321
+REASON;4;in_afara_zonei_de_intrare;ego
+Cadrul 4: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;4;roundabout-entry-maneuver;prohibited
+TIME;4;0.0001109
+REASON;5;in_afara_zonei_de_intrare;ego
+Cadrul 5: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;5;roundabout-entry-maneuver;prohibited
+TIME;5;0.0001084
+REASON;6;in_afara_zonei_de_intrare;ego
+Cadrul 6: INTERZIS - inca se apropie: automobilul nu este la intrare.
+DECISION;6;roundabout-entry-maneuver;prohibited
+TIME;6;0.0001077
+REASON;7;pieton_prioritar;person1
+Cadrul 7: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;7;roundabout-entry-maneuver;prohibited
+TIME;7;0.0001264
+REASON;8;pieton_prioritar;person1
+Cadrul 8: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;8;roundabout-entry-maneuver;prohibited
+TIME;8;0.0001127
+REASON;9;pieton_prioritar;person1
+Cadrul 9: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;9;roundabout-entry-maneuver;prohibited
+TIME;9;0.0001121
+REASON;10;pieton_prioritar;person1
+Cadrul 10: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;10;roundabout-entry-maneuver;prohibited
+TIME;10;0.0001074
+REASON;11;pieton_prioritar;person1
+Cadrul 11: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;11;roundabout-entry-maneuver;prohibited
+TIME;11;0.0001086
+REASON;12;pieton_prioritar;person1
+Cadrul 12: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;12;roundabout-entry-maneuver;prohibited
+TIME;12;0.0001267
+REASON;13;pieton_prioritar;person1
+Cadrul 13: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;13;roundabout-entry-maneuver;prohibited
+TIME;13;0.0001113
+REASON;14;pieton_prioritar;person1
+Cadrul 14: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;14;roundabout-entry-maneuver;prohibited
+TIME;14;0.0001374
+REASON;15;pieton_prioritar;person1
+Cadrul 15: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;15;roundabout-entry-maneuver;prohibited
+TIME;15;0.0001084
+REASON;16;pieton_prioritar;person1
+Cadrul 16: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;16;roundabout-entry-maneuver;prohibited
+TIME;16;0.0001218
+REASON;17;pieton_prioritar;person1
+Cadrul 17: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;17;roundabout-entry-maneuver;prohibited
+TIME;17;0.0001107
+REASON;18;pieton_prioritar;person1
+Cadrul 18: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;18;roundabout-entry-maneuver;prohibited
+TIME;18;0.000114
+REASON;19;pieton_prioritar;person1
+Cadrul 19: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;19;roundabout-entry-maneuver;prohibited
+TIME;19;0.0001233
+REASON;20;pieton_prioritar;person1
+Cadrul 20: INTERZIS - asteapta, nu patrunde: pieton pe trecere.
+DECISION;20;roundabout-entry-maneuver;prohibited
+TIME;20;0.0001079
+Cadrul 21: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;21;roundabout-entry-maneuver;allowed
+TIME;21;8.18e-05
+REASON;22;vehicul_prioritar;car1
+Cadrul 22: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;22;roundabout-entry-maneuver;prohibited
+TIME;22;0.0001151
+REASON;23;vehicul_prioritar;car1
+Cadrul 23: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;23;roundabout-entry-maneuver;prohibited
+TIME;23;0.0001122
+REASON;24;vehicul_prioritar;car1
+Cadrul 24: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+DECISION;24;roundabout-entry-maneuver;prohibited
+TIME;24;0.000133
+Cadrul 25: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;25;roundabout-entry-maneuver;allowed
+TIME;25;9.22e-05
+Cadrul 26: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;26;roundabout-entry-maneuver;allowed
+TIME;26;8.09e-05
+Cadrul 27: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;27;roundabout-entry-maneuver;allowed
+TIME;27;7.85e-05
+Cadrul 28: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;28;roundabout-entry-maneuver;allowed
+TIME;28;7.91e-05
+Cadrul 29: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;29;roundabout-entry-maneuver;allowed
+TIME;29;0.0001387
+REASON;30;in_afara_zonei_de_intrare;ego
+Cadrul 30: INTERZIS - automobilul este deja in sens; intrarea nu se mai aplica.
+DECISION;30;roundabout-entry-maneuver;prohibited
+TIME;30;0.0001029
+SFARSIT scenariu: 30 cadre.

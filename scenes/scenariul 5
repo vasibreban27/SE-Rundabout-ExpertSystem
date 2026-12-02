@@ -1,0 +1,37 @@
+Scenariul s5: Coloana la intrare si obstacol temporar
+Responsabil: Breban Vasile Sergiu, grupa 4
+
+Coloana ocupa spatiul necesar imediat dupa intrare in cadrele 6-23. In cadrele 7-10 exista si un obstacol pe traiectorie; sunt raportate ambele motive. Spatiul se elibereaza in cadrul 24, dar un vehicul prioritar impune asteptarea in cadrele 25-27. Se poate intra in cadrul 24 si in cadrele 28-29.
+
+Pas nominal: 0.2 s. Validarea nu obliga executarea imediata a manevrei.
+
+t01: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t02: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t03: prohibited in_afara_zonei_de_intrare, viteza_prea_mare
+t04: prohibited in_afara_zonei_de_intrare
+t05: prohibited in_afara_zonei_de_intrare
+t06: prohibited in_afara_zonei_de_intrare, intersectie_blocata
+t07: prohibited intersectie_blocata, obstacol_pe_traiectorie
+t08: prohibited intersectie_blocata, obstacol_pe_traiectorie
+t09: prohibited intersectie_blocata, obstacol_pe_traiectorie
+t10: prohibited intersectie_blocata, obstacol_pe_traiectorie
+t11: prohibited intersectie_blocata
+t12: prohibited intersectie_blocata
+t13: prohibited intersectie_blocata
+t14: prohibited intersectie_blocata
+t15: prohibited intersectie_blocata
+t16: prohibited intersectie_blocata
+t17: prohibited intersectie_blocata
+t18: prohibited intersectie_blocata
+t19: prohibited intersectie_blocata
+t20: prohibited intersectie_blocata
+t21: prohibited intersectie_blocata
+t22: prohibited intersectie_blocata
+t23: prohibited intersectie_blocata
+t24: allowed    conditii_verificate
+t25: prohibited vehicul_prioritar
+t26: prohibited vehicul_prioritar
+t27: prohibited vehicul_prioritar
+t28: allowed    conditii_verificate
+t29: allowed    conditii_verificate
+t30: prohibited in_afara_zonei_de_intrare

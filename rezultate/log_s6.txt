@@ -1,0 +1,125 @@
+REASON;1;vizibilitate_redusa;road1
+REASON;1;viteza_prea_mare;ego
+REASON;1;in_afara_zonei_de_intrare;ego
+Cadrul 1: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare; vizibilitate redusa.
+DECISION;1;roundabout-entry-maneuver;prohibited
+TIME;1;0.0001774
+REASON;2;vizibilitate_redusa;road1
+REASON;2;viteza_prea_mare;ego
+REASON;2;in_afara_zonei_de_intrare;ego
+Cadrul 2: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare; vizibilitate redusa.
+DECISION;2;roundabout-entry-maneuver;prohibited
+TIME;2;0.0001419
+REASON;3;vizibilitate_redusa;road1
+REASON;3;viteza_prea_mare;ego
+REASON;3;in_afara_zonei_de_intrare;ego
+Cadrul 3: INTERZIS - inca se apropie: automobilul nu este la intrare; viteza prea mare; vizibilitate redusa.
+DECISION;3;roundabout-entry-maneuver;prohibited
+TIME;3;0.0001408
+REASON;4;vizibilitate_redusa;road1
+REASON;4;in_afara_zonei_de_intrare;ego
+Cadrul 4: INTERZIS - inca se apropie: automobilul nu este la intrare; vizibilitate redusa.
+DECISION;4;roundabout-entry-maneuver;prohibited
+TIME;4;0.0001235
+REASON;5;vizibilitate_redusa;road1
+REASON;5;in_afara_zonei_de_intrare;ego
+Cadrul 5: INTERZIS - inca se apropie: automobilul nu este la intrare; vizibilitate redusa.
+DECISION;5;roundabout-entry-maneuver;prohibited
+TIME;5;0.0001223
+REASON;6;vizibilitate_redusa;road1
+REASON;6;in_afara_zonei_de_intrare;ego
+Cadrul 6: INTERZIS - inca se apropie: automobilul nu este la intrare; vizibilitate redusa.
+DECISION;6;roundabout-entry-maneuver;prohibited
+TIME;6;0.0001357
+REASON;7;vizibilitate_redusa;road1
+Cadrul 7: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;7;roundabout-entry-maneuver;prohibited
+TIME;7;9.95e-05
+REASON;8;vizibilitate_redusa;road1
+Cadrul 8: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;8;roundabout-entry-maneuver;prohibited
+TIME;8;9.81e-05
+REASON;9;vizibilitate_redusa;road1
+Cadrul 9: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;9;roundabout-entry-maneuver;prohibited
+TIME;9;0.0001159
+REASON;10;vizibilitate_redusa;road1
+Cadrul 10: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;10;roundabout-entry-maneuver;prohibited
+TIME;10;0.000101
+REASON;11;vizibilitate_redusa;road1
+Cadrul 11: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;11;roundabout-entry-maneuver;prohibited
+TIME;11;0.000101
+REASON;12;vizibilitate_redusa;road1
+Cadrul 12: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;12;roundabout-entry-maneuver;prohibited
+TIME;12;0.0001143
+REASON;13;vizibilitate_redusa;road1
+Cadrul 13: INTERZIS - asteapta, nu patrunde: vizibilitate redusa.
+DECISION;13;roundabout-entry-maneuver;prohibited
+TIME;13;9.84e-05
+REASON;14;date_insuficiente;sensors1
+Cadrul 14: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;14;roundabout-entry-maneuver;prohibited
+TIME;14;0.0001254
+REASON;15;date_insuficiente;sensors1
+Cadrul 15: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;15;roundabout-entry-maneuver;prohibited
+TIME;15;0.0001061
+REASON;16;date_insuficiente;sensors1
+Cadrul 16: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;16;roundabout-entry-maneuver;prohibited
+TIME;16;0.0001322
+REASON;17;date_insuficiente;sensors1
+Cadrul 17: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;17;roundabout-entry-maneuver;prohibited
+TIME;17;9.94e-05
+REASON;18;date_insuficiente;sensors1
+Cadrul 18: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;18;roundabout-entry-maneuver;prohibited
+TIME;18;9.83e-05
+REASON;19;date_insuficiente;sensors1
+Cadrul 19: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;19;roundabout-entry-maneuver;prohibited
+TIME;19;0.0001007
+REASON;20;date_insuficiente;sensors1
+Cadrul 20: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;20;roundabout-entry-maneuver;prohibited
+TIME;20;0.000104
+REASON;21;date_insuficiente;sensors1
+Cadrul 21: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;21;roundabout-entry-maneuver;prohibited
+TIME;21;9.69e-05
+REASON;22;date_insuficiente;sensors1
+Cadrul 22: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;22;roundabout-entry-maneuver;prohibited
+TIME;22;0.000116
+REASON;23;date_insuficiente;sensors1
+Cadrul 23: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;23;roundabout-entry-maneuver;prohibited
+TIME;23;9.66e-05
+REASON;24;date_insuficiente;sensors1
+Cadrul 24: INTERZIS - asteapta, nu patrunde: date insuficiente.
+DECISION;24;roundabout-entry-maneuver;prohibited
+TIME;24;0.0001129
+Cadrul 25: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;25;roundabout-entry-maneuver;allowed
+TIME;25;7.44e-05
+Cadrul 26: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;26;roundabout-entry-maneuver;allowed
+TIME;26;7.13e-05
+Cadrul 27: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;27;roundabout-entry-maneuver;allowed
+TIME;27;7.01e-05
+Cadrul 28: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;28;roundabout-entry-maneuver;allowed
+TIME;28;7.11e-05
+Cadrul 29: PERMIS - poate patrunde in sensul giratoriu.
+DECISION;29;roundabout-entry-maneuver;allowed
+TIME;29;7.14e-05
+REASON;30;in_afara_zonei_de_intrare;ego
+Cadrul 30: INTERZIS - automobilul este deja in sens; intrarea nu se mai aplica.
+DECISION;30;roundabout-entry-maneuver;prohibited
+TIME;30;9.16e-05
+SFARSIT scenariu: 30 cadre.
