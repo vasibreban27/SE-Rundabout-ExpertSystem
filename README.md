@@ -5,7 +5,7 @@ Proiect Sisteme Expert - Pal Roland și Breban Vasile Sergiu, grupa 4.
 Aplicația primește percepții simulate și decide pentru fiecare cadru dacă intrarea
 într-un sens giratoriu este **PERMISĂ** sau **INTERZISĂ**, explicând refuzul.
 Deciziile sunt calculate exclusiv prin regulile din `src/DRIVER-AGENT.clp`.
-Motor: CLIPS 6.4 / clipspy 1.0.6, pe structura Tictac 6.12.
+Motor: CLIPS 6.4 / clipspy 1.0.6.
 
 **10 reguli de verificare**, plus inițializare și validare (12 reguli CLIPS în total).
 **6 scenarii × 30 de cadre = 180 de cadre**: Pal Roland - s1-s3;
