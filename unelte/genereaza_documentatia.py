@@ -42,6 +42,7 @@ SCENARIOS = [
      'Vizibilitatea este redusă până la cadrul 13; urmează senzori degradați în 14-18, acoperire parțială în 19-23 și viteză necunoscută la 24. Din cadrul 25 există exact 40 m vizibilitate și date complete.'),
 ]
 RULES = [
+    ('R01', 'Inițializare preventivă', 'La începutul fiecărui cadru, manevra este implicit INTERZISĂ.'),
     ('R02', 'Date insuficiente', 'Refuz dacă lipsesc măsurări esențiale, senzorii sunt degradați sau acoperirea este parțială.'),
     ('R03', 'Sens neconfirmat', 'Refuz dacă nu este confirmat sensul giratoriu semnalizat.'),
     ('R04', 'Zona de intrare', 'Întrebarea despre pătrundere este aplicabilă numai la linia de intrare.'),
@@ -52,10 +53,11 @@ RULES = [
     ('R09', 'Pieton prioritar', 'Refuz pentru un pieton aflat pe trecerea marcată, în conflict cu traiectoria proprie.'),
     ('R10', 'Obstacol', 'Refuz dacă un obstacol ocupă traiectoria de pătrundere.'),
     ('R11', 'Obiect incomplet', 'Refuz dacă un participant observat nu are toate atributele necesare evaluării.'),
+    ('R12', 'Validare finală', 'Permite intrarea numai dacă toate condițiile obligatorii sunt îndeplinite și nu există nicio restricție.'),
 ]
 SOURCES = [
-    ('OUG nr. 195/2002, art. 56 și art. 57 alin. (3)-(4). Portal Legislativ.', 'https://legislatie.just.ro/Public/DetaliiDocument/74028'),
-    ('HG nr. 1391/2006, Regulament, art. 135 lit. d) și h). Portal Legislativ.', 'https://legislatie.just.ro/Public/DetaliiDocument/76240'),
+    ('Codul rutier al României - OUG nr. 195/2002 privind circulația pe drumurile publice, republicată, art. 56 și art. 57 alin. (3)-(4). Portal Legislativ.', 'https://legislatie.just.ro/Public/DetaliiDocument/312713'),
+    ('Regulamentul de aplicare a Codului rutier, aprobat prin HG nr. 1391/2006, art. 135 lit. d) și h). Portal Legislativ.', 'https://legislatie.just.ro/Public/DetaliiDocument/285008'),
     ('Bianca Mitroi și Vlad Ursache, Overtaking-Expert-System și documentația PDF de referință. Schelet: Tictac 6.12, material de laborator.', 'https://github.com/BiancaMitroi/SE-OvertakingExpertSystem/tree/main/Overtaking-Expert-System'),
     ('CLIPS, Basic Programming Guide, versiunea 6.4.2.', 'https://www.clipsrules.net/documentation/v642/bpg642.pdf'),
     ('clipspy 1.0.6, Python bindings for CLIPS.', 'https://pypi.org/project/clipspy/1.0.6/'),
@@ -154,7 +156,7 @@ def build_documents():
 
     page()
     h('4. Reguli și detalii tehnice')
-    p('Baza de cunoștințe este în src/DRIVER-AGENT.clp: <b>10 reguli de verificare</b> (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentarea rutieră este indicată în [1]-[2].')
+    p('Baza de cunoștințe este în src/DRIVER-AGENT.clp: <b>10 reguli de verificare</b> (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentul legislativ al regulilor rutiere îl constituie Codul rutier [1] și regulamentul său de aplicare [2].')
     table([['Regulă', 'Condiție', 'Interpretare în limbaj natural'], *RULES], [16, 37, 117])
     p('<b>Praguri:</b> viteza de 15 km/h și vizibilitatea de 40 m sunt admise. Un vehicul conflictual la exact 5 s impune așteptarea. Valorile 15 km/h, 40 m și 5 s sunt alegeri tehnice ale modelului, nu limite legale universale. Un interval peste 5 s nu transferă prioritatea celui care intră; modelul presupune că acesta nu stânjenește vehiculul prioritar.')
     h('4.1. Fluxul aplicației')

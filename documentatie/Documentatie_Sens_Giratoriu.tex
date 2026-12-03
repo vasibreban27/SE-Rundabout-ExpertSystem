@@ -33,10 +33,11 @@ Repartizarea scenariilor: Pal Roland - s1, s2, s3; Breban Vasile Sergiu - s4, s5
 
 \clearpage
 \subsection*{4. Reguli și detalii tehnice}
-Baza de cunoștințe este în src/DRIVER-AGENT.clp: 10 reguli de verificare (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentarea rutieră este indicată în [1]-[2].
+Baza de cunoștințe este în src/DRIVER-AGENT.clp: 10 reguli de verificare (R02-R11), plus inițializarea preventivă R01 și validarea finală R12. Inițial, manevra este refuzată; permisiunea este emisă numai dacă există toate datele necesare și nicio restricție. Fundamentul legislativ al regulilor rutiere îl constituie Codul rutier [1] și regulamentul său de aplicare [2].
 
 {\small\begin{tabular}{@{}p{1.35cm} p{3.45cm} p{11.45cm}@{}}\toprule
 Regulă & Condiție & Interpretare în limbaj natural \\\midrule
+R01 & Inițializare preventivă & La începutul fiecărui cadru, manevra este implicit INTERZISĂ. \\
 R02 & Date insuficiente & Refuz dacă lipsesc măsurări esențiale, senzorii sunt degradați sau acoperirea este parțială. \\
 R03 & Sens neconfirmat & Refuz dacă nu este confirmat sensul giratoriu semnalizat. \\
 R04 & Zona de intrare & Întrebarea despre pătrundere este aplicabilă numai la linia de intrare. \\
@@ -47,6 +48,7 @@ R08 & Vehicul prioritar & Refuz pentru orice vehicul deja în sens, pe traiector
 R09 & Pieton prioritar & Refuz pentru un pieton aflat pe trecerea marcată, în conflict cu traiectoria proprie. \\
 R10 & Obstacol & Refuz dacă un obstacol ocupă traiectoria de pătrundere. \\
 R11 & Obiect incomplet & Refuz dacă un participant observat nu are toate atributele necesare evaluării. \\
+R12 & Validare finală & Permite intrarea numai dacă toate condițiile obligatorii sunt îndeplinite și nu există nicio restricție. \\
 \bottomrule\end{tabular}}
 
 Praguri: viteza de 15 km/h și vizibilitatea de 40 m sunt admise. Un vehicul conflictual la exact 5 s impune așteptarea. Valorile 15 km/h, 40 m și 5 s sunt alegeri tehnice ale modelului, nu limite legale universale. Un interval peste 5 s nu transferă prioritatea celui care intră; modelul presupune că acesta nu stânjenește vehiculul prioritar.
@@ -166,10 +168,10 @@ Cadru & s1 (ms) & s2 (ms) & s3 (ms) & s4 (ms) & s5 (ms) & s6 (ms) \\\midrule
 \bottomrule\end{tabular}}
 
 \subsection*{Bibliografie}
-[1] \href{https://legislatie.just.ro/Public/DetaliiDocument/74028}{OUG nr. 195/2002, art. 56 și art. 57 alin. (3)-(4). Portal Legislativ.}
+[1] \href{https://legislatie.just.ro/Public/DetaliiDocument/312713}{Codul rutier al României - OUG nr. 195/2002 privind circulația pe drumurile publice, republicată, art. 56 și art. 57 alin. (3)-(4). Portal Legislativ.}
 
 
-[2] \href{https://legislatie.just.ro/Public/DetaliiDocument/76240}{HG nr. 1391/2006, Regulament, art. 135 lit. d) și h). Portal Legislativ.}
+[2] \href{https://legislatie.just.ro/Public/DetaliiDocument/285008}{Regulamentul de aplicare a Codului rutier, aprobat prin HG nr. 1391/2006, art. 135 lit. d) și h). Portal Legislativ.}
 
 
 [3] \href{https://github.com/BiancaMitroi/SE-OvertakingExpertSystem/tree/main/Overtaking-Expert-System}{Bianca Mitroi și Vlad Ursache, Overtaking-Expert-System și documentația PDF de referință. Schelet: Tictac 6.12, material de laborator.}
