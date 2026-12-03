@@ -118,16 +118,29 @@ Configurație: Windows-11-10.0.26300-SP0; Python 3.12.8; CLIPS 6.4/clipspy 1.0.6
 
 Rezultat: 180/180 decizii și motive corecte; 58/58 teste trecute, incluzând 41 de cazuri suplimentare, șapte strategii (1.260 de decizii) și toate cele șase scenarii prin batch CLIPS. Nicio afișare duplicată; 0 timpi zero din 5,400. Acestea sunt verificări pe date sintetice, nu o măsurare a preciziei în trafic real.
 
-\subsection*{8. Rulare și demonstrație}
+\subsection*{8. Rulare și interpretarea rezultatelor}
 Pe Windows x64, din rădăcina proiectului, lângă RULARE.cmd, runtime-ul inclus permite rularea fără instalări globale:
 
 \begin{verbatim}
-.\RULARE.cmd --scenariu s4
+.\RULARE.cmd --scenariu s5
 .\unelte\VERIFICARE.cmd
 .\unelte\TESTE.cmd
 .\unelte\MASURATORI.cmd
 \end{verbatim}
-Demonstrație: s4/t20 - pieton, INTERZIS; t21 - PERMIS; t22-t24 - vehicul prioritar, INTERZIS; t25 - PERMIS; t30 - automobil deja în sens. Fișierele rezultate/decizii\_sN.csv și rezultate/timpi\_sN.csv conțin verificarea, respectiv statisticile fiecărui cadru. Timpii variază cu încărcarea calculatorului; după măsurători noi se regenerează documentele.
+Programul afișează în consolă o singură linie pentru fiecare dintre cele 30 de cadre ale unui scenariu: numărul cadrului, decizia PERMIS sau INTERZIS și, în caz de refuz, motivul sau motivele. La final se afișează numărul de cadre verificate și totalul deciziilor din fiecare categorie.
+
+Exemplu de ieșire pentru scenariul s5 (extras):
+
+\begin{verbatim}
+Cadrul 23: INTERZIS - asteapta, nu patrunde: intersectia este blocata.
+Cadrul 24: PERMIS - poate patrunde in sensul giratoriu.
+Cadrul 25: INTERZIS - asteapta, nu patrunde: vehicul cu prioritate in sens.
+Cadrul 28: PERMIS - poate patrunde in sensul giratoriu.
+Cadrul 29: PERMIS - poate patrunde in sensul giratoriu.
+Cadrul 30: INTERZIS - automobilul este deja in sens; intrarea nu se mai aplica.
+Scenariul 5: 30 cadre verificate, 3 PERMIS / 27 INTERZIS.
+\end{verbatim}
+Cadrul 30 nu indică o interdicție de circulație în sens, ci faptul că manevra de intrare nu mai este aplicabilă. Deciziile și statisticile se găsesc în rezultate/decizii\_sN.csv și rezultate/timpi\_sN.csv. Timpii variază cu încărcarea calculatorului; după măsurători noi se regenerează documentele.
 
 \clearpage
 \subsection*{9. Timpii medii pentru fiecare cadru}
