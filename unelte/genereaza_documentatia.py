@@ -292,15 +292,51 @@ Rularea/verificarea actualizează logurile, deciziile și raportul de verificare
 raportul de regresie. Pentru refacerea setului complet: verificare, măsurători,
 apoi teste. Codul de ieșire este 0 la succes și nenul la eroare.
 
-## Demonstrație pentru prezentare
+## Regulile sistemului expert
 
-Rulează s4 și explică tranzițiile: la t20 pietonul blochează intrarea; t21 este
-PERMIS; t22-t24 sunt INTERZIS pentru vehiculul prioritar; t25 este PERMIS;
-la t30 automobilul este deja în sens, deci întrebarea nu se mai aplică.
+Regulile sunt implementate în [`src/DRIVER-AGENT.clp`](src/DRIVER-AGENT.clp),
+iar pragurile de modelare sunt definite în [`src/headers.clp`](src/headers.clp).
 
-Arată `src/DRIVER-AGENT.clp`, cadrul `percepts/scene4/t22.clp`, verificarea
-completă și `rezultate/timpi_s4.csv`. Se afișează exact o linie pe cadru.
+| ID | Regulă CLIPS | Condiție și efect |
+|---|---|---|
+| R01 | `init-entry` | Inițializează fiecare decizie ca INTERZISĂ (refuz preventiv). |
+| R02 | `incomplete-context` | Refuză intrarea dacă senzorii sunt degradați, acoperirea este incompletă sau lipsesc date esențiale valide. |
+| R03 | `unconfirmed-roundabout` | Refuză intrarea dacă sensul giratoriu nu este confirmat. |
+| R04 | `outside-entry-area` | Refuză validarea dacă automobilul nu se află la linia de intrare. |
+| R05 | `entry-speed-too-high` | Refuză intrarea la o viteză mai mare de 15 km/h. |
+| R06 | `insufficient-visibility` | Refuză intrarea dacă vizibilitatea este sub 40 m. |
+| R07 | `blocked-entry` | Refuză intrarea dacă spațiul necesar este blocat. |
+| R08 | `circulating-vehicle-conflict` | Refuză intrarea dacă un vehicul din sens are traiectorie conflictuală și TTC (timp estimat până la conflict) de cel mult 5 s. |
+| R09 | `pedestrian-on-crosswalk` | Refuză intrarea dacă un pieton se află pe o trecere marcată, pe o traiectorie conflictuală. |
+| R10 | `obstacle-on-entry-path` | Refuză intrarea dacă există un obstacol pe traiectoria de pătrundere. |
+| R11 | `incomplete-object` | Refuză intrarea dacă un vehicul, pieton sau obstacol observat nu are toate informațiile necesare. |
+| R12 | `validate-roundabout-entry` | Permite intrarea numai dacă toate condițiile obligatorii sunt îndeplinite și nu există nicio restricție. |
+
+R01 stabilește decizia implicită, R02–R11 colectează restricțiile, iar R12
+validează manevra după verificări. Dacă sunt identificate mai multe restricții,
+toate motivele sunt raportate. Se afișează o singură decizie pentru fiecare cadru.
 INTERZIS poate indica o restricție, date insuficiente sau o întrebare inaplicabilă.
+
+## Scenariile de testare
+
+Fiecare scenariu conține 30 de cadre consecutive, cu un pas nominal de 0,2 s.
+Scenariile acoperă atât condiții favorabile, cât și situații de conflict,
+date incomplete și valori la limitele pragurilor de modelare.
+
+| Scenariu | Situație simulată | Cadre PERMIS | Responsabil |
+|---|---|---|---|
+| [s1](scenes/scenariul%201) | Sens liber; reducerea vitezei de la 18 km/h la pragul de 15 km/h. | t8–t29 | Pal Roland |
+| [s2](scenes/scenariul%202) | Așteptarea unui vehicul deja în sens, până la eliberarea zonei de conflict. | t19–t29 | Pal Roland |
+| [s3](scenes/scenariul%203) | Două vehicule succesive; intervalul de 5 s este refuzat, iar cel de 5,2 s este acceptat în model. | t25–t29 | Pal Roland |
+| [s4](scenes/scenariul%204) | Pieton pe trecere, urmat de un vehicul prioritar în sens. | t21, t25–t29 | Breban Vasile Sergiu |
+| [s5](scenes/scenariul%205) | Coloană la intrare, obstacol temporar și un vehicul prioritar după eliberarea spațiului. | t24, t28–t29 | Breban Vasile Sergiu |
+| [s6](scenes/scenariul%206) | Vizibilitate redusă, senzori degradați, acoperire parțială și viteză necunoscută; revenire la condiții valide. | t25–t29 | Breban Vasile Sergiu |
+
+În toate scenariile, cadrul t30 reprezintă automobilul deja aflat în sens,
+deci întrebarea privind intrarea nu mai este aplicabilă. Cadrele sunt disponibile
+în [`percepts/`](percepts/), iar deciziile și motivele așteptate în
+[`scenes/asteptat.csv`](scenes/asteptat.csv). Permisiunea este o decizie a modelului,
+nu o comandă de executare a manevrei.
 
 ## Rezultatele obținute
 
@@ -340,7 +376,7 @@ senzorii propuși, măsurătorile fiecărui cadru și bibliografia.
 | `scenes/` | Descrierile, rezultatele așteptate și repartizarea în echipă |
 | `tests/` | Suita reproductibilă de teste |
 | `rezultate/` | Loguri, decizii, timpi, statistici și rapoarte JSON |
-| `documentatie/` | PDF-ul pentru prezentare și sursa LaTeX |
+| `documentatie/` | Documentația PDF și sursa LaTeX |
 | `unelte/` | Comenzi de verificare/măsurare, generatorul documentelor și manifestul |
 | `runtime/` | Python x64, clipspy și licențele componentelor |
 
